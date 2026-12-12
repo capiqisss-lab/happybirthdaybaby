@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Us, Always • Birthday Edition</title>
+  <style>
+    /* THEME */
+  </style>
+  <body>
+    <canvas id="art"></canvas>
+    <dialog id="viewer"></dialog>
+    <header>
+      <i>HAPPY BIRTHDAY BABY</i>
+      <details id="chap">
+        <summary>Chapters ⌄</summary>
+        <nav onclick="chap.open = false">
+          <a href="#intro">The gift</a><a href="#story">Our story</a
+          ><a href="#album">Photographs</a><a href="#girlfriend">Her photos</a><a href="#wall">All memories</a
+          ><a href="#love">Little things</a><a href="#seal">Your letter</a
+          ><a href="#last">A wish</a>
+        </nav>
+      </details>
+      <div>
+        <button id="edit" onclick="editor.showModal()">Studio</button>
+        <button id="sound" onclick="music()">♫ Sound off</button>
+      </div>
+    </header>
+    <aside id="track"></aside>
+    <main id="stage"></main>
+    <dialog id="editor">
+      <button
+        style="float: right"
+        onclick="
+          editor.close();
+          show(0);
+        "
+      >
+        Preview
+      </button>
+      <h2>Creator Studio</h2>
+      <label>Her name or nickname<input id="who" /></label
+      ><label>From<input id="by" /></label
+      ><label
+        >Your letter · use blank lines between paragraphs<textarea
+          id="letter"
+          placeholder="Sayang, I still remember…"
+        ></textarea>
+      </label>
+      <output id="words"></output
+      ><label>When we met (optional)<input type="date" id="met" /></label
+      ><label
+        >Birthday age (optional)<input
+          type="number"
+          min="1"
+          max="120"
+          id="age" /></label
+      ><label
+        >Our timeline · one memory per line<textarea
+          id="events"
+          placeholder="Our first hello&#10;Our first date"
+        ></textarea></label
+      ><label
+        >Reasons I love you · one per line<textarea
+          id="reasons"
+          placeholder="The way you laugh before you finish a joke"
+        ></textarea></label
+      ><label
+        >Optional soundtrack · up to 10 MB<input
+          type="file"
+          accept="audio/*"
+          id="song" /></label
+      ><button id="removeSong">Remove song</button><br /><label
+        >Our moments · up to 120 photos<input
+          type="file"
+          multiple
+          accept="image/*"
+          id="pics" /></label
+      ><output id="total"></output>
+      <div id="rows"></div>
+      <label
+        >Optional voice note · up to 8 MB<input
+          type="file"
+          accept="audio/*"
+          id="voice" /></label
+      ><button id="clearvoice">Remove recording</button>
+      <label
+        >A final surprise or future promise<input
+          id="secret"
+          placeholder="Check the pocket of your favourite jacket…"
+      /></label>
+      <p>
+        Save a draft before closing to keep your edits. Reopen that file to
+        continue. The gift copy hides the editor. Anyone with the file can see
+        the contents.
+      </p>
+      <button onclick="save(false)">Save editable draft</button>
+      <button onclick="save(true)">Download gift</button>
+      <p id="msg" role="status"></p>
+    </dialog>
+    <!-- SCRIPTS -->
+  </body>
+</html>
