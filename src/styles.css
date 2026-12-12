@@ -1669,7 +1669,7 @@ header {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
+  object-fit: contain;
   padding: 10px;
   background: #fff;
   box-shadow: 0 14px 28px #1d385c22;
